@@ -1,0 +1,30 @@
+{
+  "name": "notakto-socket-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "format": "biome format --write .",
+    "lint": "biome lint .",
+    "check": "biome check .",
+    "prepare": "lefthook install"
+  },
+  "packageManager": "pnpm@10.12.1",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "socket.io": "^4.8.3"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.3.8",
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.1.1",
+    "lefthook": "^2.1.10",
+    "tsx": "^4.23.1",
+    "typescript": "^7.0.2"
+  }
+}
